@@ -3,21 +3,21 @@
   width: 2000px;
   height: 1500px;
   opacity: 0.8;
-  background-image: url("/back\ ground\ logo.png");
-   background-repeat: repeat; 
-   background-repeat: no-repeat; 
+  background-image: url("/logo.png");
+  background-repeat: repeat;
+  background-repeat: no-repeat;
   /* background-repeat: repeat-y; */
-   /* background-repeat: repeat-x;  */
-   background-attachment: fixed; 
-    background-attachment: scroll;  
+  background-repeat: repeat-x;
+  background-attachment: fixed;
+  background-attachment: scroll;
   background-size: cover;
   background-size: contain;
   background-size: auto;
-    background-position: top left; 
-   background-position: top right; 
-   background-position: bottom right; 
-   background-position: bottom left; 
-  background-position: 40% 10%;   
+  background-position: top left;
+  background-position: top right;
+  background-position: bottom right;
+  background-position: bottom left;
+  background-position: 40% 10%;
 }
 section {
   background: rgba(229, 229, 193, 0.4);
@@ -25,4 +25,3 @@ section {
 h1 {
   color: rgb(70, 10, 10);
 }
-
